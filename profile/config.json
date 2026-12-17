@@ -1,0 +1,170 @@
+{
+  "login": "j0hnWeider",
+  "name": "John Weider",
+  "role": "Software Engineer  /  DevSecOps  /  AppSec",
+  "location": "Fortaleza, Brasil",
+  "log": [
+    [
+      "HEAD",
+      "Argos e Hermes",
+      "Desenvolvo um portal de jogos e um bot para Discord."
+    ],
+    [
+      "Agora",
+      "DevOps",
+      "Curso pós-graduação em DevOps."
+    ],
+    [
+      "2026",
+      "Engenharia de Software",
+      "Concluí a pós-graduação em Engenharia de Software."
+    ],
+    [
+      "2025",
+      "Defesa Cibernética",
+      "Concluí a graduação em Defesa Cibernética."
+    ]
+  ],
+  "tools": [
+    [
+      "Python",
+      "python"
+    ],
+    [
+      "FastAPI",
+      "fastapi"
+    ],
+    [
+      "SQL Server",
+      "SQL"
+    ],
+    [
+      "pytest",
+      "pytest"
+    ],
+    [
+      "Node.js",
+      "nodedotjs"
+    ],
+    [
+      "discord.js",
+      "discord"
+    ],
+    [
+      "JavaScript",
+      "javascript"
+    ],
+    [
+      "TypeScript",
+      "typescript"
+    ],
+    [
+      "Java",
+      "openjdk"
+    ],
+    [
+      "Spring Boot",
+      "springboot"
+    ],
+    [
+      "React",
+      "react"
+    ],
+    [
+      "Next.js",
+      "nextdotjs"
+    ],
+    [
+      "Angular",
+      "angular"
+    ],
+    [
+      "PostgreSQL",
+      "postgresql"
+    ],
+    [
+      "C",
+      "c"
+    ],
+    [
+      "C++",
+      "cplusplus"
+    ],
+    [
+      "Docker",
+      "docker"
+    ],
+    [
+      "Git",
+      "git"
+    ],
+    [
+      "Actions",
+      "githubactions"
+    ],
+    [
+      "Playwright",
+      "PW"
+    ],
+    [
+      "OWASP",
+      "owasp"
+    ],
+    [
+      "HTML5",
+      "html5"
+    ],
+    [
+      "CSS",
+      "css"
+    ],
+    [
+      "Tailwind",
+      "tailwindcss"
+    ]
+  ],
+  "projects": [
+    [
+      "BinSecScan",
+      "Analisa cabeçalhos e seções de arquivos binários ELF e PE.",
+      "C",
+      "ELF  /  PE  /  CI"
+    ],
+    [
+      "fuzzer-api",
+      "Testa APIs REST e identifica respostas anômalas em requisições HTTP.",
+      "C++",
+      "HTTP  /  REST  /  Fuzzing"
+    ],
+    [
+      "QA-Forge",
+      "Integra testes de API, interface, contrato e desempenho ao CI/CD.",
+      "TypeScript",
+      "Playwright  /  Pact  /  Allure"
+    ],
+    [
+      "security-testing",
+      "Valida cenários de segurança em APIs com testes automatizados.",
+      "TypeScript",
+      "Playwright  /  JWT  /  OWASP"
+    ]
+  ],
+  "links": [
+    [
+      "GitHub",
+      "https://github.com/j0hnWeider"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/john-weider/"
+    ],
+    [
+      "Repositórios",
+      "https://github.com/j0hnWeider?tab=repositories"
+    ],
+    [
+      "Atividade",
+      "https://github.com/j0hnWeider?tab=overview"
+    ]
+  ]
+}
