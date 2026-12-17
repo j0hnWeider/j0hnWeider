@@ -13,7 +13,6 @@ from urllib.request import Request, urlopen
 root = Path(__file__).resolve().parent
 config = json.loads((root / "config.json").read_text("utf8"))
 icons = json.loads((root / "icons.json").read_text("utf8"))
-portrait = (root / "portrait.txt").read_text().splitlines()
 query = """query($login:String!){user(login:$login){followers{totalCount} contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions contributionCalendar{weeks{contributionDays{date contributionCount}}}} repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){totalCount nodes{stargazerCount languages(first:30,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}"""
 
 
@@ -109,10 +108,7 @@ for theme in ["dark", "light"]:
     shades = (["#18242c","#cdffe0","#94f2bd","#5cdf99","#2cb67d","#177051","#08291e"] if dark else
               ["#edf3f4","#c8f8de","#9ce9c3","#62ce9e","#259f71","#116146","#053728"])
     start(1280, 420, config["name"])
-    for y, row in enumerate(portrait):
-        for x, val in enumerate(row):
-            rect(31+x*9, 31+y*9, 8, 8, shades[int(val)], 2, (x+y)*.012)
-    text(438, 76, "@" + config["login"], 26, accent, 700)
+    text(640, 62, "@" + config["login"], 26, accent, 700, "middle")
     name = config["name"].upper()
     for x in range(65):
         for y in range(11):
@@ -120,9 +116,9 @@ for theme in ["dark", "light"]:
             letter = name[col//6] if 0 <= col < len(name)*6 else " "
             lit = letter in glyphs and 2 <= y < 9 and col%6 < 5 and int(glyphs[letter][2*y-4:2*y-2],16) & (16 >> (col%6))
             fill = accent if lit else (line if (x*31+y*13+x*y)%7 < 2 else tile)
-            rect(430+12*x, 107+y*12, 10, 10, fill, 2, x*.018+y*.009 if lit else None)
-    text(438, 297, config["role"], 29, fg, 700)
-    text(438, 350, config["location"], 24, dim)
+            rect(121+16*x, 88+y*16, 14, 14, fill, 2, x*.018+y*.009 if lit else None)
+    text(640, 322, config["role"], 31, fg, 700, "middle")
+    text(640, 374, config["location"], 25, dim, 500, "middle")
     save("header")
 
     start(1280, 325, "Trajetória")
