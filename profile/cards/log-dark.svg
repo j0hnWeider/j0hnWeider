@@ -10,8 +10,8 @@
 <text x="60" y="48" text-anchor="start" fill="#edf6ff" font-size="22" font-weight="700">git log --graph</text>
 <rect x="45" y="98" width="3" height="174" rx="1" fill="#293541"/>
 <rect x="38" y="90" width="17" height="17" rx="4" fill="#57e69f" class="pop" style="animation-delay:0.00s"/>
-<text x="81" y="106" text-anchor="start" fill="#57e69f" font-size="21" font-weight="500">ffaee74</text>
-<text x="202" y="106" text-anchor="start" fill="#edf6ff" font-size="24" font-weight="500">Desenvolvo um portal de jogos e um bot para Discord.</text>
+<text x="81" y="106" text-anchor="start" fill="#57e69f" font-size="21" font-weight="500">0e43169</text>
+<text x="202" y="106" text-anchor="start" fill="#edf6ff" font-size="24" font-weight="500">Desenvolvo MMORPGs e plataformas web para seus servidores.</text>
 <text x="1234" y="106" text-anchor="end" fill="#a3b4c6" font-size="21" font-weight="500">HEAD</text>
 <rect x="38" y="146" width="17" height="17" rx="4" fill="#2cb67d" class="pop" style="animation-delay:0.18s"/>
 <text x="81" y="162" text-anchor="start" fill="#57e69f" font-size="21" font-weight="500">cb96cfb</text>
