@@ -1,8 +1,41 @@
-<img align="right" src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="150" alt="Cyber GIF"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img src="./profile/cards/header-light.svg" alt="John Weider | Software Engineer, DevSecOps e AppSec | Fortaleza, Brasil" width="100%"></picture>
 
+Desenvolvo aplicações web e APIs e automatizo testes de qualidade e segurança. Na Versatille Medical, participei da migração para renderização no servidor com Next.js, que reduziu em **68% o tempo de carregamento das páginas**.
 
-**Software Engineer | DevSecOps | Software Architecture | Application Security**
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/log-dark.svg"><img src="./profile/cards/log-light.svg" alt="Trajetória | Argos e Hermes, pós-graduação em DevOps em andamento, pós-graduação em Engenharia de Software e graduação em Defesa Cibernética concluídas" width="100%"></picture>
 
-Graduado em Defesa Cibernética e pós-graduado em Engenharia de Software.
-Construo sistemas seguros e resilientes, com foco em arquitetura de software, DevSecOps, CI/CD e segurança de aplicações.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" alt="Python, FastAPI, SQL Server, pytest, Node.js, discord.js, JavaScript, TypeScript, Java, Spring Boot, React, Next.js, Angular, PostgreSQL, C, C++, Docker, Git, Actions, Playwright, OWASP, HTML5, CSS, Tailwind" width="100%"></picture>
 
+| Projeto | Tecnologias que utilizo |
+| --- | --- |
+| **Argos Online** | Python, FastAPI, Uvicorn, Jinja2, SQL Server, pyodbc, JavaScript, HTML, CSS, pytest e PyInstaller |
+| **Hermes** | Node.js, discord.js, Luxon, dotenv e testes com node:test |
+| **QA-Forge e security-testing** | TypeScript, Playwright, Allure, ESLint e GitHub Actions. No QA-Forge, também uso Pact para testar contratos de API. |
+| **BinSecScan e fuzzer-api** | C para análise de binários e C++ para testes de APIs HTTP |
+
+<details>
+<summary>Outras ferramentas e tecnologias</summary>
+
+- **Aplicações e dados** · Java, Spring Boot, Hibernate, Express.js, React, Next.js, Angular, Vite, Tailwind CSS, PostgreSQL, MongoDB e Firebase
+- **Segurança de aplicações** · OWASP Top 10, SAST, OAuth 2.0 e JWT
+- **Infraestrutura e entrega** · Docker, AWS EKS, Git, GitHub Actions e CI/CD
+
+</details>
+
+## Projetos públicos
+
+<a href="https://github.com/j0hnWeider/BinSecScan"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project0-dark.svg"><img src="./profile/cards/project0-light.svg" alt="BinSecScan | Analisa cabeçalhos e seções de arquivos binários ELF e PE." width="49%"></picture></a> <a href="https://github.com/j0hnWeider/fuzzer-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project1-dark.svg"><img src="./profile/cards/project1-light.svg" alt="fuzzer-api | Testa APIs REST e identifica respostas anômalas em requisições HTTP." width="49%"></picture></a>
+
+<a href="https://github.com/j0hnWeider/QA-Forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project2-dark.svg"><img src="./profile/cards/project2-light.svg" alt="QA-Forge | Integra testes de API, interface, contrato e desempenho ao CI/CD." width="49%"></picture></a> <a href="https://github.com/j0hnWeider/security-testing"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project3-dark.svg"><img src="./profile/cards/project3-light.svg" alt="security-testing | Valida cenários de segurança em APIs com testes automatizados." width="49%"></picture></a>
+
+## Atividade
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" alt="Commits, pull requests, issues, estrelas e repositórios" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" alt="Distribuição das linguagens nos projetos públicos de autoria própria" width="49%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/calendar-dark.svg"><img src="./profile/cards/calendar-light.svg" alt="Contribuições dos últimos 12 meses, sequência atual e maior sequência em dias" width="100%"></picture>
+
+<sub>Commits, PRs e issues dos últimos 12 meses. Estrelas, repositórios e linguagens consideram os projetos públicos de minha autoria, sem forks. O período em dourado indica a maior sequência de dias com contribuições.</sub>
+
+<a href="https://github.com/j0hnWeider"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link0-dark.svg"><img src="./profile/cards/link0-light.svg" alt="GitHub" width="24%"></picture></a> <a href="https://www.linkedin.com/in/john-weider/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link1-dark.svg"><img src="./profile/cards/link1-light.svg" alt="LinkedIn" width="24%"></picture></a> <a href="https://github.com/j0hnWeider?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link2-dark.svg"><img src="./profile/cards/link2-light.svg" alt="Repositórios" width="24%"></picture></a> <a href="https://github.com/j0hnWeider?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link3-dark.svg"><img src="./profile/cards/link3-light.svg" alt="Atividade" width="24%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img src="./profile/cards/footer-light.svg" alt="git push origin main • Everything up-to-date" width="100%"></picture>
