@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 98" width="1280" height="98" font-family="Consolas,DejaVu Sans Mono,monospace"><title>git push origin main</title>
+<style>
+    @media (prefers-reduced-motion:no-preference) {
+      .pop {transform-box:fill-box;transform-origin:center;animation:build 12s infinite both}
+      @keyframes build {0%,100%{opacity:.16;transform:scale(.62)} 5%,91%{opacity:1;transform:scale(1)}}
+    }</style>
+<rect x="0" y="0" width="1280" height="98" rx="24" fill="#cdd9e0"/>
+<rect x="1" y="1" width="1278" height="96" rx="23" fill="#ffffff"/>
+<text x="32" y="58" text-anchor="start" fill="#112332" font-size="23" font-weight="700">$ git push origin main</text>
+<rect x="385" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.00s"/>
+<rect x="401" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.04s"/>
+<rect x="417" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.07s"/>
+<rect x="433" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.11s"/>
+<rect x="449" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.14s"/>
+<rect x="465" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.18s"/>
+<rect x="481" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.21s"/>
+<rect x="497" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.25s"/>
+<rect x="513" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.28s"/>
+<rect x="529" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.32s"/>
+<rect x="545" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.35s"/>
+<rect x="561" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.39s"/>
+<rect x="577" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.42s"/>
+<rect x="593" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.46s"/>
+<rect x="609" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.49s"/>
+<rect x="625" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.53s"/>
+<rect x="641" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.56s"/>
+<rect x="657" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.60s"/>
+<rect x="673" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.63s"/>
+<rect x="689" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.67s"/>
+<rect x="705" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.70s"/>
+<rect x="721" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.74s"/>
+<rect x="737" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.77s"/>
+<rect x="753" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.81s"/>
+<rect x="769" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.84s"/>
+<rect x="785" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.88s"/>
+<rect x="801" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.91s"/>
+<rect x="817" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.95s"/>
+<rect x="833" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:0.98s"/>
+<rect x="849" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:1.02s"/>
+<rect x="865" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:1.05s"/>
+<rect x="881" y="41" width="12" height="16" rx="2" fill="#087747" class="pop" style="animation-delay:1.09s"/>
+<text x="1248" y="58" text-anchor="end" fill="#456071" font-size="23" font-weight="500">Everything up-to-date</text>
+</svg>
