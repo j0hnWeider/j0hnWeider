@@ -1,8 +1,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img src="./profile/cards/header-light.svg" alt="John Weider | Software Engineer, DevSecOps e AppSec | Fortaleza, Brasil" width="100%"></picture>
 
-Desenvolvo aplicações web e APIs e automatizo testes de qualidade e segurança. Na Versatille Medical, participei da migração para renderização no servidor com Next.js, que reduziu em **68% o tempo de carregamento das páginas**.
+Desenvolvo **MMORPGs** e as **plataformas web** que integram os jogadores aos servidores. No Argos Online, trabalho no painel do jogador, na transferência de personagens e nos rankings da Guerra de Nação. Também desenvolvo o Hermes, bot de moderação e eventos para o Discord.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/log-dark.svg"><img src="./profile/cards/log-light.svg" alt="Trajetória | Argos e Hermes, pós-graduação em DevOps em andamento, pós-graduação em Engenharia de Software e graduação em Defesa Cibernética concluídas" width="100%"></picture>
+Trabalho com APIs e automação de testes de qualidade e segurança. Na Versatille Medical, participei da migração para renderização no servidor com Next.js, que reduziu em **68% o tempo de carregamento das páginas**.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/log-dark.svg"><img src="./profile/cards/log-light.svg" alt="Trajetória | Desenvolvimento de MMORPGs e plataformas web para servidores de jogos, pós-graduação em DevOps em andamento, pós-graduação em Engenharia de Software e graduação em Defesa Cibernética concluídas" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" alt="Python, FastAPI, SQL Server, pytest, Node.js, discord.js, JavaScript, TypeScript, Java, Spring Boot, React, Next.js, Angular, PostgreSQL, C, C++, Docker, Git, Actions, Playwright, OWASP, HTML5, CSS, Tailwind" width="100%"></picture>
 
