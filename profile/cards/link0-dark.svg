@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 77" width="300" height="77" font-family="Consolas,DejaVu Sans Mono,monospace"><title>GitHub</title>
+<style>
+    @media (prefers-reduced-motion:no-preference) {
+      .pop {transform-box:fill-box;transform-origin:center;animation:build 12s infinite both}
+      @keyframes build {0%,100%{opacity:.16;transform:scale(.62)} 5%,91%{opacity:1;transform:scale(1)}}
+    }</style>
+<rect x="0" y="0" width="300" height="77" rx="24" fill="#293541"/>
+<rect x="1" y="1" width="298" height="75" rx="23" fill="#0d1117"/>
+<rect x="25" y="32" width="13" height="13" rx="3" fill="#57e69f" class="pop" style="animation-delay:0.00s"/>
+<text x="56" y="47" text-anchor="start" fill="#edf6ff" font-size="23" font-weight="700">GitHub</text>
+<text x="269" y="47" text-anchor="end" fill="#57e69f" font-size="23" font-weight="700">↗</text>
+</svg>

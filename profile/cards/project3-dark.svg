@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 259" width="630" height="259" font-family="Consolas,DejaVu Sans Mono,monospace"><title>security-testing</title>
+<style>
+    @media (prefers-reduced-motion:no-preference) {
+      .pop {transform-box:fill-box;transform-origin:center;animation:build 12s infinite both}
+      @keyframes build {0%,100%{opacity:.16;transform:scale(.62)} 5%,91%{opacity:1;transform:scale(1)}}
+    }</style>
+<rect x="0" y="0" width="630" height="259" rx="24" fill="#293541"/>
+<rect x="1" y="1" width="628" height="257" rx="23" fill="#0d1117"/>
+<rect x="32" y="34" width="19" height="19" rx="4" fill="#57e69f" class="pop" style="animation-delay:0.36s"/>
+<text x="68" y="53" text-anchor="start" fill="#edf6ff" font-size="30" font-weight="700">security-testing</text>
+<text x="591" y="53" text-anchor="end" fill="#57e69f" font-size="30" font-weight="600">↗</text>
+<text x="32" y="106" text-anchor="start" fill="#edf6ff" font-size="22" font-weight="500">Valida cenários de segurança em APIs com</text>
+<text x="32" y="137" text-anchor="start" fill="#edf6ff" font-size="22" font-weight="500">testes automatizados.</text>
+<text x="32" y="222" text-anchor="start" fill="#57e69f" font-size="20" font-weight="700">TypeScript</text>
+<text x="597" y="222" text-anchor="end" fill="#a3b4c6" font-size="18" font-weight="500">Playwright  /  JWT  /  OWASP</text>
+</svg>

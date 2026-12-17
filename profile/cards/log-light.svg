@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 325" width="1280" height="325" font-family="Consolas,DejaVu Sans Mono,monospace"><title>Trajetória</title>
+<style>
+    @media (prefers-reduced-motion:no-preference) {
+      .pop {transform-box:fill-box;transform-origin:center;animation:build 12s infinite both}
+      @keyframes build {0%,100%{opacity:.16;transform:scale(.62)} 5%,91%{opacity:1;transform:scale(1)}}
+    }</style>
+<rect x="0" y="0" width="1280" height="325" rx="24" fill="#cdd9e0"/>
+<rect x="1" y="1" width="1278" height="323" rx="23" fill="#ffffff"/>
+<rect x="32" y="32" width="14" height="14" rx="3" fill="#087747"/>
+<text x="60" y="48" text-anchor="start" fill="#112332" font-size="22" font-weight="700">git log --graph</text>
+<rect x="45" y="98" width="3" height="174" rx="1" fill="#cdd9e0"/>
+<rect x="38" y="90" width="17" height="17" rx="4" fill="#087747" class="pop" style="animation-delay:0.00s"/>
+<text x="81" y="106" text-anchor="start" fill="#087747" font-size="21" font-weight="500">ffaee74</text>
+<text x="202" y="106" text-anchor="start" fill="#112332" font-size="24" font-weight="500">Desenvolvo um portal de jogos e um bot para Discord.</text>
+<text x="1234" y="106" text-anchor="end" fill="#456071" font-size="21" font-weight="500">HEAD</text>
+<rect x="38" y="146" width="17" height="17" rx="4" fill="#259f71" class="pop" style="animation-delay:0.18s"/>
+<text x="81" y="162" text-anchor="start" fill="#087747" font-size="21" font-weight="500">cb96cfb</text>
+<text x="202" y="162" text-anchor="start" fill="#112332" font-size="24" font-weight="500">Curso pós-graduação em DevOps.</text>
+<text x="1234" y="162" text-anchor="end" fill="#456071" font-size="21" font-weight="500">Agora</text>
+<rect x="38" y="202" width="17" height="17" rx="4" fill="#259f71" class="pop" style="animation-delay:0.36s"/>
+<text x="81" y="218" text-anchor="start" fill="#087747" font-size="21" font-weight="500">f5d94ec</text>
+<text x="202" y="218" text-anchor="start" fill="#112332" font-size="24" font-weight="500">Concluí a pós-graduação em Engenharia de Software.</text>
+<text x="1234" y="218" text-anchor="end" fill="#456071" font-size="21" font-weight="500">2026</text>
+<rect x="38" y="258" width="17" height="17" rx="4" fill="#259f71" class="pop" style="animation-delay:0.54s"/>
+<text x="81" y="274" text-anchor="start" fill="#087747" font-size="21" font-weight="500">a9fe507</text>
+<text x="202" y="274" text-anchor="start" fill="#112332" font-size="24" font-weight="500">Concluí a graduação em Defesa Cibernética.</text>
+<text x="1234" y="274" text-anchor="end" fill="#456071" font-size="21" font-weight="500">2025</text>
+</svg>
