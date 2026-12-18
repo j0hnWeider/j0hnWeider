@@ -130,7 +130,7 @@ for theme in ["dark", "light"]:
         text(81, y, sha256(message.encode()).hexdigest()[:7], 21, accent)
         text(202, y, message, 24)
         text(1234, y, when, 21, dim, 500, "end")
-    save("log")
+    save("trajetoria")
 
     start(1280, 510, "Tecnologias")
     label("Tecnologias")

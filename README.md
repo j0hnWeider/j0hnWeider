@@ -4,7 +4,7 @@ Desenvolvo **MMORPGs** e as **plataformas web** que integram os jogadores aos se
 
 Trabalho com APIs e automação de testes de qualidade e segurança. Na Versatille Medical, participei da migração para renderização no servidor com Next.js, que reduziu em **68% o tempo de carregamento das páginas**.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/log-dark.svg"><img src="./profile/cards/log-light.svg" alt="Trajetória | Desenvolvimento de MMORPGs e plataformas web para servidores de jogos, pós-graduação em DevOps em andamento, pós-graduação em Engenharia de Software e graduação em Defesa Cibernética concluídas" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/trajetoria-dark.svg"><img src="./profile/cards/trajetoria-light.svg" alt="Trajetória | Desenvolvimento de MMORPGs e plataformas web para servidores de jogos, pós-graduação em DevOps em andamento, pós-graduação em Engenharia de Software em 2026 e graduação em Defesa Cibernética em 2022" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" alt="Python, FastAPI, SQL Server, pytest, Node.js, discord.js, JavaScript, TypeScript, Java, Spring Boot, React, Next.js, Angular, PostgreSQL, C, C++, Docker, Git, Actions, Playwright, OWASP, HTML5, CSS, Tailwind" width="100%"></picture>
 
