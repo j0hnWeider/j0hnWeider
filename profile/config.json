@@ -138,9 +138,9 @@
     ],
     [
       "QA-Forge",
-      "Integra testes de API, interface, contrato e desempenho ao CI/CD.",
-      "TypeScript",
-      "Playwright  /  Pact  /  Allure"
+      "Monitora CPU e memória por processo e analisa latências do k6 e logs JSONL.",
+      "C17 / C++20",
+      "TypeScript  /  Playwright  /  k6"
     ],
     [
       "security-testing",

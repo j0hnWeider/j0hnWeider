@@ -9,8 +9,8 @@
 <rect x="32" y="34" width="19" height="19" rx="4" fill="#087747" class="pop" style="animation-delay:0.24s"/>
 <text x="68" y="53" text-anchor="start" fill="#112332" font-size="30" font-weight="700">QA-Forge</text>
 <text x="591" y="53" text-anchor="end" fill="#087747" font-size="30" font-weight="600">↗</text>
-<text x="32" y="106" text-anchor="start" fill="#112332" font-size="22" font-weight="500">Integra testes de API, interface, contrato</text>
-<text x="32" y="137" text-anchor="start" fill="#112332" font-size="22" font-weight="500">e desempenho ao CI/CD.</text>
-<text x="32" y="222" text-anchor="start" fill="#087747" font-size="20" font-weight="700">TypeScript</text>
-<text x="597" y="222" text-anchor="end" fill="#456071" font-size="18" font-weight="500">Playwright  /  Pact  /  Allure</text>
+<text x="32" y="106" text-anchor="start" fill="#112332" font-size="22" font-weight="500">Monitora CPU e memória por processo e</text>
+<text x="32" y="137" text-anchor="start" fill="#112332" font-size="22" font-weight="500">analisa latências do k6 e logs JSONL.</text>
+<text x="32" y="222" text-anchor="start" fill="#087747" font-size="20" font-weight="700">C17 / C++20</text>
+<text x="597" y="222" text-anchor="end" fill="#456071" font-size="18" font-weight="500">TypeScript  /  Playwright  /  k6</text>
 </svg>
