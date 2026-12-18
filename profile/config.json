@@ -1,13 +1,13 @@
 {
   "login": "j0hnWeider",
   "name": "John Weider",
-  "role": "Software Engineer  /  DevSecOps  /  AppSec",
+  "role": "Software Engineer | AppSec | DevSecOps | C/C++ & .NET",
   "location": "Fortaleza, Brasil",
   "log": [
     [
       "HEAD",
-      "MMORPGs e plataformas web",
-      "Desenvolvo MMORPGs e plataformas web para seus servidores."
+      "AppSec e DevSecOps",
+      "Desenvolvo ferramentas para testar APIs e validar entregas."
     ],
     [
       "Agora",
@@ -144,9 +144,9 @@
     ],
     [
       "security-testing",
-      "Valida cenários de segurança em APIs com testes automatizados.",
+      "Automatiza testes de segurança de APIs e publica relatórios no Allure.",
       "TypeScript",
-      "Playwright  /  JWT  /  OWASP"
+      "Playwright  /  OWASP  /  Allure"
     ]
   ],
   "links": [
