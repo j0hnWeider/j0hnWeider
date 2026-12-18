@@ -20,7 +20,7 @@
 <rect x="44" y="146" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.63s"/>
 <rect x="44" y="132" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.70s"/>
 <rect x="44" y="118" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.77s"/>
-<text x="78" y="95" text-anchor="middle" fill="#112332" font-size="25" font-weight="700">359</text>
+<text x="78" y="95" text-anchor="middle" fill="#112332" font-size="25" font-weight="700">363</text>
 <text x="78" y="323" text-anchor="middle" fill="#456071" font-size="19" font-weight="500">Commits</text>
 <rect x="162" y="272" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.05s"/>
 <rect x="162" y="258" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.12s"/>
@@ -28,13 +28,13 @@
 <rect x="162" y="230" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.26s"/>
 <rect x="162" y="216" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.33s"/>
 <rect x="162" y="202" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.40s"/>
-<rect x="162" y="188" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.47s"/>
+<rect x="162" y="188" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.47s"/>
 <rect x="162" y="174" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.54s"/>
 <rect x="162" y="160" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.61s"/>
 <rect x="162" y="146" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.68s"/>
 <rect x="162" y="132" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.75s"/>
 <rect x="162" y="118" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.82s"/>
-<text x="196" y="179" text-anchor="middle" fill="#112332" font-size="25" font-weight="700">23</text>
+<text x="196" y="165" text-anchor="middle" fill="#112332" font-size="25" font-weight="700">24</text>
 <text x="196" y="323" text-anchor="middle" fill="#456071" font-size="19" font-weight="500">PRs</text>
 <rect x="280" y="272" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.10s"/>
 <rect x="280" y="258" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.17s"/>
@@ -48,7 +48,7 @@
 <rect x="280" y="146" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.73s"/>
 <rect x="280" y="132" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.80s"/>
 <rect x="280" y="118" width="68" height="10" rx="2" fill="#eff5f6" class="pop" style="animation-delay:0.87s"/>
-<text x="314" y="193" text-anchor="middle" fill="#112332" font-size="25" font-weight="700">10</text>
+<text x="314" y="193" text-anchor="middle" fill="#112332" font-size="25" font-weight="700">11</text>
 <text x="314" y="323" text-anchor="middle" fill="#456071" font-size="19" font-weight="500">Issues</text>
 <rect x="398" y="272" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.15s"/>
 <rect x="398" y="258" width="68" height="10" rx="2" fill="#087747" class="pop" style="animation-delay:0.22s"/>
