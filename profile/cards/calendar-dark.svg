@@ -375,11 +375,12 @@
 <rect x="864" y="93" width="13" height="15" rx="3" fill="#57e69f" class="pop" style="animation-delay:0.99s"/>
 <rect x="864" y="111" width="13" height="15" rx="3" fill="#57e69f" class="pop" style="animation-delay:0.99s"/>
 <rect x="864" y="129" width="13" height="15" rx="3" fill="#151e28" class="pop" style="animation-delay:0.99s"/>
-<text x="32" y="253" text-anchor="start" fill="#a3b4c6" font-size="19" font-weight="500">2025-12-21   /   2026-12-22</text>
+<rect x="864" y="147" width="13" height="15" rx="3" fill="#57e69f" class="pop" style="animation-delay:0.99s"/>
+<text x="32" y="253" text-anchor="start" fill="#a3b4c6" font-size="19" font-weight="500">2025-12-21   /   2026-12-23</text>
 <text x="935" y="101" text-anchor="start" fill="#a3b4c6" font-size="21" font-weight="500">Contribuições</text>
-<text x="1240" y="101" text-anchor="end" fill="#57e69f" font-size="28" font-weight="700">4495</text>
+<text x="1240" y="101" text-anchor="end" fill="#57e69f" font-size="28" font-weight="700">4567</text>
 <text x="935" y="155" text-anchor="start" fill="#a3b4c6" font-size="21" font-weight="500">Sequência atual</text>
-<text x="1240" y="155" text-anchor="end" fill="#57e69f" font-size="28" font-weight="700">9</text>
+<text x="1240" y="155" text-anchor="end" fill="#57e69f" font-size="28" font-weight="700">1</text>
 <text x="935" y="209" text-anchor="start" fill="#a3b4c6" font-size="21" font-weight="500">Recorde em dias</text>
 <text x="1240" y="209" text-anchor="end" fill="#d89128" font-size="28" font-weight="700">110</text>
 </svg>
